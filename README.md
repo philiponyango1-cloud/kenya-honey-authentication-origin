@@ -1,8 +1,8 @@
-# Kenyan Honey Authentication & Origin (Eastern Mau Forest)
+# Kenya Honey Authentication & Origin (Eastern Mau Forest)
 
 > **Quantitative melissopalynological profiling (13,500 pollen grains across 27 batches), Maurizio density validation, 8 authenticated unifloral honeys, and multivariate PCA & Ward cluster modeling for East African honey traceability.**
 
-![Scree Plot of Components Against Eigenvalues](./images/Scree_Plot_of_Components_Against_Eigenvalues.png)
+![Scree Plot of Components Against Eigenvalues](./Scree_Plot_of_Components_Against_Eigenvalues.png)
 
 ---
 
@@ -12,11 +12,11 @@ This repository presents a complete botanical and geographical authentication fr
 ---
 
 ## Repository Reference Documents (PDF)
-* 📄 **[Frequency of Occurrence of Pollen Types from Various Taxa (PDF)](./pdfs/Frequency_of_Occurrence_of_Pollen_Types_from_Various_Taxa.pdf)** — Botanical family representation across all 39 families and 76 pollen morphotypes.
-* 📄 **[Frequency Classes and Range of Pollen Types in Honey Samples Studied (PDF)](./pdfs/Frequency_Classes_and_Range_of_Pollen_Types_in_Honey_Samples_Studied.pdf)** — Spectrum classification across rare, infrequent, frequent, and very frequent classes.
-* 📄 **[Pollen Types, Shannon-Weaver Diversity Index, and Pollen Density of Eastern Mau Honey Samples (PDF)](./pdfs/Pollen_Types_Shannon_Weaver_Diversity_and_Pollen_Density_Eastern_Mau.pdf)** — Sample-level pollen richness, diversity indices (`H'`), and Log Pollen Density across all 27 batches.
-* 📄 **[Pollen Type Frequency Classes in Honey Samples Collected in Eastern Mau (PDF)](./pdfs/Pollen_Type_Frequency_Classes_in_Honey_Samples_Collected_in_Eastern_Mau.pdf)** — Complete botanical origin breakdown across predominant, secondary, important minor, and minor pollen categories.
-* 📄 **[Principal Component Analysis Summary Tables (PDF)](./pdfs/Principal_Component_Analysis_Summary_Tables.pdf)** — PCA communalities, total variance explained, and component matrix loadings.
+* 📄 **[Frequency of Occurrence of Pollen Types from Various Taxa (PDF)](./Frequency_of_Occurrence_of_Pollen_Types_from_Various_Taxa.pdf)** — Botanical family representation across all 39 families and 76 pollen morphotypes.
+* 📄 **[Frequency Classes and Range of Pollen Types in Honey Samples Studied (PDF)](./Frequency_Classes_and_Range_of_Pollen_Types_in_Honey_Samples_Studied.pdf)** — Spectrum classification across rare, infrequent, frequent, and very frequent classes.
+* 📄 **[Pollen Types, Shannon-Weaver Diversity Index, and Pollen Density of Eastern Mau Honey Samples (PDF)](./Pollen_Types_Shannon_Weaver_Diversity_and_Pollen_Density_Eastern_Mau.pdf)** — Sample-level pollen richness, diversity indices (`H'`), and Log Pollen Density across all 27 batches.
+* 📄 **[Pollen Type Frequency Classes in Honey Samples Collected in Eastern Mau (PDF)](./Pollen_Type_Frequency_Classes_in_Honey_Samples_Collected_in_Eastern_Mau.pdf)** — Complete botanical origin breakdown across predominant, secondary, important minor, and minor pollen categories.
+* 📄 **[Principal Component Analysis Summary Tables (PDF)](./Principal_Component_Analysis_Summary_Tables.pdf)** — PCA communalities, total variance explained, and component matrix loadings.
 
 ---
 
@@ -53,13 +53,13 @@ Out of the 27 analyzed batches, **8 batches (29.63%)** qualified as commercial *
 ## Multivariate Authentication Models
 
 ### Principal Component Analysis
-![Saturation of Variables in Axes of First Two Principal Components](./images/Saturation_of_Variables_in_Axes_of_First_Two_Principal_Components.png)
+![Saturation of Variables in Axes of First Two Principal Components](./Saturation_of_Variables_in_Axes_of_First_Two_Principal_Components.png)
 
 * **Component 1 (`44.07%` variance, Eigenvalue `2.64`):** Driven by **Log Pollen Density** (`0.88`), **Season** (`-0.87`), **Pollen Types** (`0.86`), and **Honey Type** (`0.59`).
 * **Component 2 (`23.60%` variance, Eigenvalue `1.42`):** Driven by **Sites / Mesoregion** (`-0.78`) and **Shannon-Weaver Diversity Index** (`0.73`).
 
 ### Ward Hierarchical Cluster Analysis
-![Dendrogram from Cluster Analysis of 27 Honey Samples from Eastern Mau Forest](./images/Dendrogram_from_Cluster_Analysis_of_27_Honey_Samples_from_Eastern_Mau_Forest.png)
+![Dendrogram from Cluster Analysis of 27 Honey Samples from Eastern Mau Forest](./Dendrogram_from_Cluster_Analysis_of_27_Honey_Samples_from_Eastern_Mau_Forest.png)
 
 * Ward linkage clustering grouped all **April unifloral samples from Mariashoni (`MA-S1-AP`, `MA-S2-AP`, `MA-S3-AP`)** into an isolated cluster and separated dry-season **December batches (`KA-S2-DE`, `KA-S3-DE`, `NE-S1-DE`, `NE-S2-DE`)**.
 
@@ -69,4 +69,4 @@ Out of the 27 analyzed batches, **8 batches (29.63%)** qualified as commercial *
 **Dr. Philip Omondi Onyango, PhD**  
 Department of Botany & Herbarium, Maseno University  
 Melissopalynologist | Honey Authentication Expert | Forensic Palynology Consultant  
-[← Back to Main Portfolio Hub](https://github.com)
+[← Back to Main Portfolio Hub](../Melissopalynology-portfolio-Honey-authentication-Kenya/)
